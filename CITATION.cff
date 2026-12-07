@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use PhoSiteformer or CSPred in your research, please cite the following paper."
+title: "CSPred"
+authors:
+  - family-names: Zhang
+    given-names: Menghuan
+  - family-names: Zhang
+    given-names: Yizhi
+  - family-names: Dong
+    given-names: Keqin
+  - family-names: Lin
+    given-names: Jin
+  - family-names: Cui
+    given-names: Xingang
+  - family-names: Zhang
+    given-names: Yong
+repository-code: "https://github.com/ZhangMenghuan-Tongji/CSPred"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zhang
+      given-names: Menghuan
+    - family-names: Zhang
+      given-names: Yizhi
+    - family-names: Dong
+      given-names: Keqin
+    - family-names: Lin
+      given-names: Jin
+    - family-names: Cui
+      given-names: Xingang
+    - family-names: Zhang
+      given-names: Yong
+  title: "Identification of Critical Phosphorylation Sites Enhancing Kinase Activity With a Bimodal Fusion Framework"
+  journal: "Molecular & Cellular Proteomics"
+  year: 2025
+  volume: 24
+  issue: 1
+  doi: "10.1016/j.mcpro.2024.100889"
